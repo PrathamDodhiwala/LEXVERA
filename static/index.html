@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LEXVERA — Legal research workspace</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<div id="login" class="login-shell hidden"><div class="login-art"><div class="brand"><span class="mark">L</span><span>LEXVERA</span></div><div><span class="eyebrow">INDIAN TECHNOLOGY LAW</span><h1>Research built<br>on evidence.</h1><p>A private workspace for searching legal provisions, tracing citations and preserving your research.</p></div><div class="login-footer">Local-first research • Source-controlled answers</div></div><form id="loginForm" class="login-form"><h2>Welcome back.</h2><p>Sign in to your research workspace.</p><label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="primary">Sign in <span>→</span></button><p class="error" id="loginError"></p><small>First time? Create an account using the setup command in the README.</small></form></div>
+<div id="app" class="shell hidden">
+<aside class="sidebar"><div class="brand"><span class="mark">L</span><span>LEXVERA<small>Research workspace</small></span></div><div class="nav-label">WORKSPACE</div>
+<nav><button data-view="research" class="active"><span>⌕</span> Research</button><button data-view="library"><span>▤</span> Document library</button><button data-view="evaluation"><span>▧</span> Evaluation</button><button data-view="logs"><span>◷</span> Usage &amp; status</button></nav>
+<div class="matter-head"><span>MATTERS</span><button id="newMatter" title="New matter">＋</button></div><div id="matters"></div>
+<div class="sidebar-bottom"><div class="local"><i></i> Local workspace</div><div id="currentUser"></div><button id="logout">Sign out</button></div></aside>
+<main><header class="topbar"><div id="crumb">Workspace / Research</div><div class="top-meta"><span class="pill" id="provider">Exact-source readout</span><span id="clock"></span></div></header>
+<div id="alert" role="status" class="alert hidden"></div><section id="content"></section></main>
+</div>
+<dialog id="sourceDialog"><div class="dialog-top"><strong>Source viewer</strong><button id="closeSource">×</button></div><div id="sourceBody"></div></dialog>
+<script src="/static/app.js" defer></script></body></html>

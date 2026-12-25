@@ -1,0 +1,89 @@
+{
+  "cases": 6,
+  "run": 6,
+  "passed": 6,
+  "skipped": 0,
+  "citation_precision": 100.0,
+  "citation_recall": 100.0,
+  "exact_case_accuracy": 100.0,
+  "refusal_rate": 16.7,
+  "correct_refusals": 1,
+  "duration_ms": 13,
+  "details": [
+    {
+      "id": "D01",
+      "question": "When do temporary access cards expire?",
+      "expected": [
+        "DEMO:1"
+      ],
+      "status": "answered",
+      "passed": true,
+      "actual": [
+        "DEMO:1"
+      ],
+      "latency_ms": 7
+    },
+    {
+      "id": "D02",
+      "question": "Where are research notes archived?",
+      "expected": [
+        "DEMO:2"
+      ],
+      "status": "answered",
+      "passed": true,
+      "actual": [
+        "DEMO:2"
+      ],
+      "latency_ms": 1
+    },
+    {
+      "id": "D03",
+      "question": "When is lost equipment reported?",
+      "expected": [
+        "DEMO:3"
+      ],
+      "status": "answered",
+      "passed": true,
+      "actual": [
+        "DEMO:3"
+      ],
+      "latency_ms": 1
+    },
+    {
+      "id": "D04",
+      "question": "What does travel reimbursement require?",
+      "expected": [
+        "DEMO:4"
+      ],
+      "status": "answered",
+      "passed": true,
+      "actual": [
+        "DEMO:4"
+      ],
+      "latency_ms": 1
+    },
+    {
+      "id": "D05",
+      "question": "When is backup restoration tested?",
+      "expected": [
+        "DEMO:5"
+      ],
+      "status": "answered",
+      "passed": true,
+      "actual": [
+        "DEMO:5"
+      ],
+      "latency_ms": 1
+    },
+    {
+      "id": "D06",
+      "question": "What is the lunar orbit velocity?",
+      "expected": [],
+      "status": "refused",
+      "passed": true,
+      "actual": [],
+      "latency_ms": 1
+    }
+  ],
+  "demo": true
+}

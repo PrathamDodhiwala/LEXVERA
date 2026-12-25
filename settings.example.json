@@ -1,0 +1,9 @@
+{
+  "provider": "extractive",
+  "endpoint": "http://127.0.0.1:11434/v1/chat/completions",
+  "model": "qwen2.5:7b",
+  "api_key_env": "LEXVERA_API_KEY",
+  "timeout_seconds": 45,
+  "embedding_model": "",
+  "minimum_score": 0.22
+}

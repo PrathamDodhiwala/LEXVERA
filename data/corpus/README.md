@@ -1,0 +1,1 @@
+Place the four unmodified official PDFs listed in ../sources.json here under the specified filenames. Run python -m lexvera ingest-official. The downloader can fetch them automatically when internet access is available. The original PDF is retained, hashed, and linked by page. Review parsed boundaries before using for actual research.

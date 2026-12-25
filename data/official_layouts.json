@@ -1,0 +1,1547 @@
+{
+  "IT": {
+    "sha256": "003b3218fe399b293c73f6aef9ca52e5c1d080388c43fb0523572c1dc5f3d529",
+    "anchors": [
+      {
+        "number": "1",
+        "page": 7,
+        "line": 24,
+        "line_sha256": "42059b403fc71f7facea6f708eb24562a0e35320df02d5c630455e99eb7a2419",
+        "heading": "Short title, extent, commencement and application"
+      },
+      {
+        "number": "2",
+        "page": 7,
+        "line": 36,
+        "line_sha256": "2e6055c1e991855788f0cbc6e7f341b1062ec310d5664218b3fbe4c0e66535e8",
+        "heading": "Definitions"
+      },
+      {
+        "number": "3",
+        "page": 10,
+        "line": 23,
+        "line_sha256": "e3c93549892ee364fa13754cde0761466b7a584ee2b27f4d7fd8a649e2992be5",
+        "heading": "Authentication of electronic records"
+      },
+      {
+        "number": "3A",
+        "page": 10,
+        "line": 38,
+        "line_sha256": "d95642645b3fce5b7b2c16ebcb709686ca1d5208a45b2dad0d75bfc87064cb42",
+        "heading": "Electronic signature"
+      },
+      {
+        "number": "4",
+        "page": 11,
+        "line": 20,
+        "line_sha256": "7cd1fa52fcb6acd82d2d1d7e2788efbe26d8341a8150639bccea872126b687db",
+        "heading": "Legal recognition of electronic records"
+      },
+      {
+        "number": "5",
+        "page": 11,
+        "line": 25,
+        "line_sha256": "854680dc20f5bbff91052828dd6d68427dba248862e12588686b717bd2600bda",
+        "heading": "Legal recognition of [electronic signatures]"
+      },
+      {
+        "number": "6",
+        "page": 11,
+        "line": 33,
+        "line_sha256": "b6de120fd0873836ea882c2a93ca392ba5470b346caaff1ea038fdf6e0b869bd",
+        "heading": "Use of electronic records and [electronic signatures ] in Government and its agencies"
+      },
+      {
+        "number": "6A",
+        "page": 12,
+        "line": 4,
+        "line_sha256": "53c95cc0ca4e626e7771d91e65190675f4d75d66399ed4e8d1243cadfa6575ec",
+        "heading": "Delivery of services by service provider"
+      },
+      {
+        "number": "7",
+        "page": 12,
+        "line": 23,
+        "line_sha256": "8952d2fb1dd5f7b8bf030cf0904768f88a9c1aad91dc809403e25cfdb35942f3",
+        "heading": "Retention of electronic records"
+      },
+      {
+        "number": "7A",
+        "page": 12,
+        "line": 37,
+        "line_sha256": "b705c8e7db71e5a00171b3d34dbc03a36db2f53a47d20b0a7c659c5be34d7e4e",
+        "heading": "Audit of documents , etc., maintained in electronic form"
+      },
+      {
+        "number": "8",
+        "page": 12,
+        "line": 41,
+        "line_sha256": "14b3e188e31b0a8bad09a4999ddb9a40bbe7fe6b3c6d2657c3ddc9ddd2771416",
+        "heading": "Publication of rule, regulation, etc., in Electronic Gazette"
+      },
+      {
+        "number": "9",
+        "page": 12,
+        "line": 48,
+        "line_sha256": "7193b9fff991744f33b0dc6512aa28e4990bcd01b04590ba58aa5474aac518e7",
+        "heading": "Sections 6, 7 and 8 not to confer right to insist document should be accepted in electronic form"
+      },
+      {
+        "number": "10",
+        "page": 13,
+        "line": 6,
+        "line_sha256": "1129946644c6624dc825e9f8adfbbe5c94daf572e334b400e8cd803c728abe82",
+        "heading": "Power to make rules by Central Government in respect of [electronic signature ]"
+      },
+      {
+        "number": "10A",
+        "page": 13,
+        "line": 15,
+        "line_sha256": "7a5e055fe93bfe51bd7086f6d016145dc13d71bbbc7c239917c3fa9d46af5e19",
+        "heading": "Validity of contracts formed through electronic means"
+      },
+      {
+        "number": "11",
+        "page": 13,
+        "line": 22,
+        "line_sha256": "10bff339d7906314b3df75701c77fee37adb02316c5927d3e36fa728038cfdc7",
+        "heading": "Attribution of electronic records"
+      },
+      {
+        "number": "12",
+        "page": 13,
+        "line": 28,
+        "line_sha256": "66bd3171875e3dd5159f894f20f84cb8a671dd2a796f69807a224185e811550d",
+        "heading": "Acknowledgment of receipt"
+      },
+      {
+        "number": "13",
+        "page": 13,
+        "line": 44,
+        "line_sha256": "ff8fb550c683102015ab47992095bc3cdf98a74ba51f6ec706fbf055b0ab8c3b",
+        "heading": "Time and place of despatch and receipt of electronic record"
+      },
+      {
+        "number": "14",
+        "page": 14,
+        "line": 28,
+        "line_sha256": "d743c6184bccc2fc8968cda266b238d37bec86aef5ee9aed361331800ba336fb",
+        "heading": "Secure electronic record"
+      },
+      {
+        "number": "15",
+        "page": 14,
+        "line": 31,
+        "line_sha256": "780871ed4c378e2063c4c058fd7ff96d7b4ec8c5f1ab40c0afb4c88cdc3a6970",
+        "heading": "Secure electronic signature"
+      },
+      {
+        "number": "16",
+        "page": 14,
+        "line": 39,
+        "line_sha256": "40947826eab42a8f303d595db3276a6e08f9486477f7054c30556487febf8dd2",
+        "heading": "Security procedures and practices"
+      },
+      {
+        "number": "17",
+        "page": 14,
+        "line": 46,
+        "line_sha256": "d0b416562f322d86866723c951d9d6f2b2d91a7508814714fd8d92a724914a9d",
+        "heading": "Appointment of Controller and other officers"
+      },
+      {
+        "number": "18",
+        "page": 15,
+        "line": 13,
+        "line_sha256": "338e2356ed4d412b2c7070ad5ffa56780516ee0eba092cfdb62f31b1f24b4c03",
+        "heading": "Functions of Controller"
+      },
+      {
+        "number": "19",
+        "page": 15,
+        "line": 37,
+        "line_sha256": "8f3633734e68fac611807247329ffb3b34fb4d74c2778b369bfa21e62f2f7eed",
+        "heading": "Recognition of foreign Certifying Authorities"
+      },
+      {
+        "number": "20",
+        "page": 16,
+        "line": 2,
+        "line_sha256": "c58291eebe9404974295255c50fca2f01fb9b06d91bac300313fa2281bddac6d",
+        "heading": "[Controller to act as repository"
+      },
+      {
+        "number": "21",
+        "page": 16,
+        "line": 4,
+        "line_sha256": "1574b78bddc1bec1ad765ced4761a4d45a17fe59de2a83f73b63089a1c8fe90e",
+        "heading": "Licence to issue [electronic signature] Certificates"
+      },
+      {
+        "number": "22",
+        "page": 16,
+        "line": 15,
+        "line_sha256": "f6caead0b0249479ba3cc6ad3f0e71659b03727426882e629044c983cfffafce",
+        "heading": "Application for licence"
+      },
+      {
+        "number": "23",
+        "page": 16,
+        "line": 23,
+        "line_sha256": "95c157f11d61a9263d1e1c1b08537bdcd462777f60798e66705213e993271ad6",
+        "heading": "Renewal of licence"
+      },
+      {
+        "number": "24",
+        "page": 16,
+        "line": 28,
+        "line_sha256": "cfa5b9801c1bc5d79b88aa64b59189f73f7e4edee7a6e164d1b2f0eb51196d08",
+        "heading": "Procedure for grant or rejection of licence"
+      },
+      {
+        "number": "25",
+        "page": 16,
+        "line": 33,
+        "line_sha256": "5db84b582a0f7541c027e993344b97c72ed1f0a210bc76d3074acaf66e934f03",
+        "heading": "Suspension of licence"
+      },
+      {
+        "number": "26",
+        "page": 17,
+        "line": 6,
+        "line_sha256": "926de830dd67dc2a997d9dde644f6fe1ac521dd6aa1e69489b9cb3d09bee5626",
+        "heading": "Notice of suspension or revocation of licence"
+      },
+      {
+        "number": "27",
+        "page": 17,
+        "line": 15,
+        "line_sha256": "6a89266eb7904f049b114dc8a05c9e337905b8075824f27f855e42ae5e467107",
+        "heading": "Power to delegate"
+      },
+      {
+        "number": "28",
+        "page": 17,
+        "line": 17,
+        "line_sha256": "f9141dab4de0f5a38d0456390699f65b7049c9eef3c08e4dd2ed89aa0cbe5590",
+        "heading": "Power to investigate contraventions"
+      },
+      {
+        "number": "29",
+        "page": 17,
+        "line": 23,
+        "line_sha256": "cec2b91701150932bcbb94a1ba290cba5ddb4bc0202cf4605ebbe48dd5245c1f",
+        "heading": "Access to computers and data"
+      },
+      {
+        "number": "30",
+        "page": 17,
+        "line": 33,
+        "line_sha256": "4d1b7556ab33c23e36ff48f11fbdb5a986f0a58023bf74d467906ee496917cb7",
+        "heading": "Certifying Authority to follow certain procedures"
+      },
+      {
+        "number": "31",
+        "page": 17,
+        "line": 43,
+        "line_sha256": "774ecc8f9d1ae0a56f2d482a53cc6a6363b68265acd9a8d985f150713c35bad9",
+        "heading": "Certifying Authority to ensure compliance of the Act, etc"
+      },
+      {
+        "number": "32",
+        "page": 18,
+        "line": 2,
+        "line_sha256": "757d2f8fbfb788fdccc5a7ed3ba3a2b39e29932948000b4c2248b8ba3bbdfbf1",
+        "heading": "Display of licence"
+      },
+      {
+        "number": "33",
+        "page": 18,
+        "line": 4,
+        "line_sha256": "408ca29996cd4f94b933be5e2597af347b15712a20493a9320d7bb9f947d8d6c",
+        "heading": "Surrender of licence"
+      },
+      {
+        "number": "34",
+        "page": 18,
+        "line": 9,
+        "line_sha256": "e1ab4236515630edac7d583b2be3d22502b2744070ac19cda5f2180b4097192f",
+        "heading": "Disclosure"
+      },
+      {
+        "number": "35",
+        "page": 18,
+        "line": 23,
+        "line_sha256": "4c8e5067c71cd08a46b5da0ddf24cdb872a5970e1e40ad40d187d68726435467",
+        "heading": "Certifying authority to issue [electronic signature] Certificate"
+      },
+      {
+        "number": "36",
+        "page": 18,
+        "line": 39,
+        "line_sha256": "3f808369e706a1d895cc792132969ea2b106110c97cc6b63473ed1016907a04a",
+        "heading": "Representations upon issuance of Digital Signature Certificate"
+      },
+      {
+        "number": "37",
+        "page": 19,
+        "line": 11,
+        "line_sha256": "0619f414f2770fa781e6979d87afbff333179064f78e42ad38ae8f6ab21094dc",
+        "heading": "Suspension of Digital Signature Certificate"
+      },
+      {
+        "number": "38",
+        "page": 19,
+        "line": 22,
+        "line_sha256": "773da408f0b547e307fb192205c3e258ae08e34b77ea8e3152cc1a57af62ffd7",
+        "heading": "Revocation of Digital Signature Certificate"
+      },
+      {
+        "number": "39",
+        "page": 19,
+        "line": 41,
+        "line_sha256": "fdda3d5b44d35af88c47f65710438bb4f878518749ba569872e56e12032047a8",
+        "heading": "Notice of suspension or revocation"
+      },
+      {
+        "number": "40",
+        "page": 20,
+        "line": 6,
+        "line_sha256": "cc978114a0731e760bf1a3dd6f0a70abeeb370847df5de60744a5c17d70543ba",
+        "heading": "Generating key pair"
+      },
+      {
+        "number": "40A",
+        "page": 20,
+        "line": 10,
+        "line_sha256": "bbc69459306d76457a748c84079de1e18b49e7714eb70c5990d5cd2fef8485f8",
+        "heading": "Duties of subscriber of Electronic Signature Certificate"
+      },
+      {
+        "number": "41",
+        "page": 20,
+        "line": 12,
+        "line_sha256": "7c731600a4db3e443fa227f5ff5e7c4c9ac86b768779a3011fb89c320caf4226",
+        "heading": "Acceptance of Digital Signature Certificate"
+      },
+      {
+        "number": "42",
+        "page": 20,
+        "line": 26,
+        "line_sha256": "42c71ca80aebb38cd7d9b8107a32ef8a1cc6d84db1d933f9310c4b238d22eb39",
+        "heading": "Control of private key"
+      },
+      {
+        "number": "43",
+        "page": 20,
+        "line": 36,
+        "line_sha256": "13e146aac10a95fbb359020f8a80afde2ae886554aa87de9176227836002dd90",
+        "heading": "[Penalty and compensation ] for damage to computer, computer system, etc"
+      },
+      {
+        "number": "43A",
+        "page": 21,
+        "line": 41,
+        "line_sha256": "98376d1ed097aebbe432f7eb85331ee5874889538e03bea6d73563f8b9ca4a13",
+        "heading": "Compensation for failure to protect data"
+      },
+      {
+        "number": "44",
+        "page": 22,
+        "line": 14,
+        "line_sha256": "b0c914f292d4ec8a58ed7f89b5d01fcadaa6a78be695fea4e03f3cb73e9068d9",
+        "heading": "Penalty for failure to furnish information, return, etc"
+      },
+      {
+        "number": "45",
+        "page": 22,
+        "line": 26,
+        "line_sha256": "ad59b1f432a9749625fa23dda061ae29462dadfab90dbf2e8824f829984f3a7b",
+        "heading": "Residuary penalty"
+      },
+      {
+        "number": "46",
+        "page": 22,
+        "line": 32,
+        "line_sha256": "282f4125f8128733b733cfd3197ab4d791731b3449d6a8b33ff52fec188c5793",
+        "heading": "Power to adjudicate"
+      },
+      {
+        "number": "47",
+        "page": 23,
+        "line": 17,
+        "line_sha256": "98af13d7643b183756d27573d60b8d4bb170d891555d7c106709ff30bf096c42",
+        "heading": "Factors to be taken into account by the adjudicating officer"
+      },
+      {
+        "number": "48",
+        "page": 23,
+        "line": 25,
+        "line_sha256": "56008be0a0e913242df83d7782b58f61b8d994215ba4970510949373e400482e",
+        "heading": "Establishment of [Appellate Tribunal]"
+      },
+      {
+        "number": "49",
+        "page": 23,
+        "line": 32,
+        "line_sha256": "b2575cc6da9d1fbd38ff4b5f1a874ad288ce4e329ff890321fb40c2fed03cb72",
+        "heading": "[Composition of Cyber Appellate Tribunal"
+      },
+      {
+        "number": "50",
+        "page": 23,
+        "line": 34,
+        "line_sha256": "949818c3fe2b609a5e453b11a564fe04f97d540b1e9bc7086812ea4fcfb02dbe",
+        "heading": "[Qualifications for appointment as Chairperson and Members of Cyber Appellate Tribunal"
+      },
+      {
+        "number": "51",
+        "page": 23,
+        "line": 36,
+        "line_sha256": "e5569414a61b51644cc72479b64cb9e2ada343d485b6bcdf045e4132a0fe5476",
+        "heading": "[Term of office, conditions of service, etc., of Chairperson and Members"
+      },
+      {
+        "number": "52",
+        "page": 23,
+        "line": 38,
+        "line_sha256": "5408f7bc43042c69de3dd8b66b8071341b10c921b346d06e3e4d1b3977c57f82",
+        "heading": "[Salary, allowances and other terms and conditions of service of Chairperson and Members"
+      },
+      {
+        "number": "52A",
+        "page": 23,
+        "line": 40,
+        "line_sha256": "86783751e9ac873a21083078073b3b440dce805796c39207c3098d29421a78b8",
+        "heading": "[Powers of superintendence, direction, etc"
+      },
+      {
+        "number": "52B",
+        "page": 23,
+        "line": 41,
+        "line_sha256": "cb3aacaf2bc5ffbbf865e54de329d5cd31da83135a8ec8bb39fd7413b29a57e8",
+        "heading": "[Distribution of business among Benches"
+      },
+      {
+        "number": "52C",
+        "page": 23,
+        "line": 42,
+        "line_sha256": "dae0b9fad5210a8cf82f6c3f230e75ce7abb67476f22b27508e202bc321c1555",
+        "heading": "[Power of Chairperson to transfer cases"
+      },
+      {
+        "number": "52D",
+        "page": 23,
+        "line": 43,
+        "line_sha256": "dd2db58d6455692ba104ea32228906ef4d4d6792ac49fd26e8a49313010190ca",
+        "heading": "Decision by majority"
+      },
+      {
+        "number": "53",
+        "page": 24,
+        "line": 4,
+        "line_sha256": "3f4945f771b35bc54a86dcbc93f4a809e1bc7561497d1b24861fe1e1a22a7fff",
+        "heading": "[Filling up of vacancies"
+      },
+      {
+        "number": "54",
+        "page": 24,
+        "line": 6,
+        "line_sha256": "f2e6932544f8b926ae3dff63f4db0439f05682ca6f854f2c532264ba3886a4bb",
+        "heading": "[Resignation and removal"
+      },
+      {
+        "number": "55",
+        "page": 24,
+        "line": 7,
+        "line_sha256": "af62e3d40de327504eb009bcf83177ee8fe6c6313fd7950d35417d674b8646cf",
+        "heading": "Orders constituting Appellate Tribunal to be final and not to invalidate its proceedings"
+      },
+      {
+        "number": "56",
+        "page": 24,
+        "line": 12,
+        "line_sha256": "40509970af7198a72e2abe127a34e28182cd64d1b9a4860a9843f4dab9cde0c8",
+        "heading": "[Staff of the Cyber Appellate Tribunal"
+      },
+      {
+        "number": "57",
+        "page": 24,
+        "line": 14,
+        "line_sha256": "4ef123911ebd8e0455c4eac9ef6bb1f8b641194ed769c6ec1af83ee8addcdd42",
+        "heading": "Appeal to [Appellate Tribunal]"
+      },
+      {
+        "number": "58",
+        "page": 24,
+        "line": 32,
+        "line_sha256": "2959fd1e1e15800c4de238a1acb6b5940f3e0b95247d775d865330645e640c03",
+        "heading": "Procedure and powers of the [Appellate Tribunal]"
+      },
+      {
+        "number": "59",
+        "page": 25,
+        "line": 6,
+        "line_sha256": "5c4b6b0792078b11e916758905663a807430c18a28bc44206fad47aaba9450ce",
+        "heading": "Right to legal representation"
+      },
+      {
+        "number": "60",
+        "page": 25,
+        "line": 8,
+        "line_sha256": "9f73fbd96988052ad4b74684edef8d98012e3b0a835aff73e5396d750002130d",
+        "heading": "Limitation"
+      },
+      {
+        "number": "61",
+        "page": 25,
+        "line": 10,
+        "line_sha256": "c650c45581009614c885f2fdfb4578c21f436624f2ba501723444dd93e936584",
+        "heading": "Civil court not to have jurisdiction"
+      },
+      {
+        "number": "62",
+        "page": 25,
+        "line": 15,
+        "line_sha256": "6e160ef9b5d2e32496ded5dd01a42358af50da1382410f572a045a54cc1741df",
+        "heading": "Appeal to High Court"
+      },
+      {
+        "number": "63",
+        "page": 25,
+        "line": 22,
+        "line_sha256": "8c1765524ceb0cb691a4489ba73c5da0b6b9ab66738491c6f3c37cb8e4d0f7ac",
+        "heading": "Compounding of contraventions"
+      },
+      {
+        "number": "64",
+        "page": 25,
+        "line": 37,
+        "line_sha256": "36bf298a86aff4f22202529c79fb4c1921e603b83a63d8a05b479590e64cb132",
+        "heading": "Recovery of [penalty or compensation]"
+      },
+      {
+        "number": "65",
+        "page": 25,
+        "line": 42,
+        "line_sha256": "ddb0a0138dcd05968ba68132fb1af03be527b5ef6b3430b900e3426390d223b8",
+        "heading": "Tampering with computer source documents"
+      },
+      {
+        "number": "66",
+        "page": 26,
+        "line": 5,
+        "line_sha256": "10c4d9dad7432827f5e6e026116a7a2359186fc1f3acaba6f51b3009976928e0",
+        "heading": "Computer related offences"
+      },
+      {
+        "number": "66A",
+        "page": 26,
+        "line": 13,
+        "line_sha256": "d5ded7325477b5f613b47cf17e0cad9556aa80cf7f16388f90eb3fdd90e19b08",
+        "heading": "[Punishment for sending offensive messages through communication service, etc"
+      },
+      {
+        "number": "66B",
+        "page": 26,
+        "line": 16,
+        "line_sha256": "585d80176a37e8168cc6b5349993e69917f748f36757e9d1737b0d80aa0bc497",
+        "heading": "Punishment for dishonestly receiving stolen computer resource or communication device"
+      },
+      {
+        "number": "66C",
+        "page": 26,
+        "line": 21,
+        "line_sha256": "ffbe1617dcaa4c63811e0b71da716795bda67327ede9a3c95498a386fda4deca",
+        "heading": "Punishment for identity theft"
+      },
+      {
+        "number": "66D",
+        "page": 26,
+        "line": 25,
+        "line_sha256": "9d8f7e34968366179f2b80e49b9622a5c6e3386ea965dc8adef1365c306fe5d4",
+        "heading": "Punishment for cheating by personation by using computer resource"
+      },
+      {
+        "number": "66E",
+        "page": 26,
+        "line": 29,
+        "line_sha256": "b5cbcef4ab4f9f06a494b8d55f0845d8733327108bd91d917920c5bb6f5ed70d",
+        "heading": "Punishment for violation of privacy"
+      },
+      {
+        "number": "66F",
+        "page": 27,
+        "line": 3,
+        "line_sha256": "875dc81a010f8f8f7576c597358c27895cbdb57ff8dfaa070522b9c71e727e11",
+        "heading": "Punishment for cyber terrorism"
+      },
+      {
+        "number": "67",
+        "page": 27,
+        "line": 26,
+        "line_sha256": "cdef21bbe60fa27ae984aed2dec19cdc1b97ddba3e6a0ce6e172158dc82afd12",
+        "heading": "Punishment for publishing or transmitting obscene material in electronic form"
+      },
+      {
+        "number": "67A",
+        "page": 27,
+        "line": 34,
+        "line_sha256": "61fad83aeb140dffe671197b5fe8052cc7cf2f7fa07813574d656cff9fc7b9cb",
+        "heading": "Punishment for publishing or transmitting of material containing sexually explicit act, etc., in electronic form"
+      },
+      {
+        "number": "67B",
+        "page": 27,
+        "line": 41,
+        "line_sha256": "b8e20008b0247f58d87f8ec450875a6a6a6426cd0b6254c307a972a4eb34a28c",
+        "heading": "Punishment for publishing or transmitting of material depicting children in sexually explicit act, etc., in electronic form"
+      },
+      {
+        "number": "67C",
+        "page": 28,
+        "line": 16,
+        "line_sha256": "a783fc0dc2ed176ca6d13c3db06142ff6e6b764331ba774e1cceaae3c5a4a977",
+        "heading": "Preservation and retention of information by intermediaries"
+      },
+      {
+        "number": "68",
+        "page": 28,
+        "line": 21,
+        "line_sha256": "f1608992c7d602d4723c3d8a3d4e7cf78deec368ced12fdb6c234bbf2f412b39",
+        "heading": "Power of Controller to give directions"
+      },
+      {
+        "number": "69",
+        "page": 28,
+        "line": 28,
+        "line_sha256": "4cfe9cf96936979dfc5378352c5a281d598e6d2bad90d9ff22b564e0d730d75e",
+        "heading": "Power to issue directions for interception or monitoring or decryption of any information through any computer resource"
+      },
+      {
+        "number": "69A",
+        "page": 29,
+        "line": 2,
+        "line_sha256": "4f0ee941aeec75628f2b816b137a70c6b8b00dfa21227f0dc9f6ede615e096e1",
+        "heading": "Power to issue directions for blocking for public access of any information through any computer resource"
+      },
+      {
+        "number": "69B",
+        "page": 29,
+        "line": 14,
+        "line_sha256": "799e74048b84d7e6734b24123b324e9a07efa998fda1a94f8abbe80c1caa0301",
+        "heading": "Power to authorise to monitor and collect traffic data or information through any computer resource for cyber security"
+      },
+      {
+        "number": "70",
+        "page": 29,
+        "line": 34,
+        "line_sha256": "38610a707ccfdc13918b1e99ee4369ae71a5793fb95eee6dad17c74243e6cd9e",
+        "heading": "Protected system"
+      },
+      {
+        "number": "70A",
+        "page": 29,
+        "line": 47,
+        "line_sha256": "3f6a436aef74a8b5dcff065133b099d74979f5961aeed08166102b2c40e43956",
+        "heading": "National nodal agency"
+      },
+      {
+        "number": "70B",
+        "page": 30,
+        "line": 6,
+        "line_sha256": "7339e90d1ef287894d745f2e0b24a7ac9c6238b0c19fe66b3a501089631d9323",
+        "heading": "Indian Computer Emergency Response Team to serve as national agency for incident response"
+      },
+      {
+        "number": "71",
+        "page": 30,
+        "line": 33,
+        "line_sha256": "76c051b45bd9e52076df75ab234357e04d4067e4c221e88f45b831c1bb2c3dce",
+        "heading": "Penalty for misrepresentation"
+      },
+      {
+        "number": "72",
+        "page": 30,
+        "line": 37,
+        "line_sha256": "08a4c2c7c1269e84012dd0f8a62214612a58d8b52c9a525226ba9da893c3805e",
+        "heading": "Penalty for Breach of confidentiality and privacy"
+      },
+      {
+        "number": "72A",
+        "page": 30,
+        "line": 43,
+        "line_sha256": "1d5d028205e2db60aaac21d394aede37d65b37b6b24c83cf7210d1d62253dfb8",
+        "heading": "[Penalty] for disclosure of information in breach of lawful contract"
+      },
+      {
+        "number": "73",
+        "page": 31,
+        "line": 6,
+        "line_sha256": "33c15315807eb5696a536acd7c8242b8ba05027a77f1d66688f6f5e57a5c2e26",
+        "heading": "Penalty for publishing [electronic signature] Certificate false in certain particulars"
+      },
+      {
+        "number": "74",
+        "page": 31,
+        "line": 17,
+        "line_sha256": "af43d2bddc121622d51efea1d5065a7175b5d9db9a5d0b1e37b840c5e676b7c3",
+        "heading": "Publication for fraudulent purpose"
+      },
+      {
+        "number": "75",
+        "page": 31,
+        "line": 21,
+        "line_sha256": "bb82d746e779c56504e51040aa5215301848cf27e79d7b1b24686a9a4d66c018",
+        "heading": "Act to apply for offence or contravention committed outside India"
+      },
+      {
+        "number": "76",
+        "page": 31,
+        "line": 27,
+        "line_sha256": "0283a084c8d41931b91ffe5cc93568e974f2e8d636219723bef282dea307ef53",
+        "heading": "Confiscation"
+      },
+      {
+        "number": "77",
+        "page": 31,
+        "line": 38,
+        "line_sha256": "df5e3221a68bdfd3be80a98d4791d4e4f9d402ebb8baaf56f4fa295e81a998c6",
+        "heading": "Compensation, penalties or confiscation not to interfere with other punishment"
+      },
+      {
+        "number": "77A",
+        "page": 31,
+        "line": 42,
+        "line_sha256": "b9c114fc1e0bb3a0f256f95e373644e2f01ff7db3f948cc1b48a0947c251cdcb",
+        "heading": "Compounding of offences"
+      },
+      {
+        "number": "77B",
+        "page": 32,
+        "line": 8,
+        "line_sha256": "4a787c87490ce4e6978493cc29e1ba787d977086818cb7a6e289e79e49c4f607",
+        "heading": "Offences with three years imprisonment to be bailable"
+      },
+      {
+        "number": "78",
+        "page": 32,
+        "line": 12,
+        "line_sha256": "b846ce8315844c03670b92bffa3ab191879a2bd4fd9ac4dfcd77b8471b813245",
+        "heading": "Power to investigate offences"
+      },
+      {
+        "number": "79",
+        "page": 32,
+        "line": 17,
+        "line_sha256": "857a9979e720e105cd676aa0093733490467e5f5d678d57f63786676b9762b54",
+        "heading": "Exemption from liability of intermediary in certain cases"
+      },
+      {
+        "number": "79A",
+        "page": 32,
+        "line": 43,
+        "line_sha256": "5a250384f9996aa1826160dd59462b011b438c033272a3f0009239fc7bf80647",
+        "heading": "Central Government to notify Examiner of Electronic Evidence"
+      },
+      {
+        "number": "80",
+        "page": 33,
+        "line": 7,
+        "line_sha256": "7c3162aa13de742017e0a102648628d46250f4aee28bec3d8f6d5d337cf860d4",
+        "heading": "Power of police officer and other officers to enter, search, etc"
+      },
+      {
+        "number": "81",
+        "page": 33,
+        "line": 21,
+        "line_sha256": "4c00e150a6658a62f0f361afb6c607ab191883189932159b76632558d5038964",
+        "heading": "Act to have overriding effect"
+      },
+      {
+        "number": "81A",
+        "page": 33,
+        "line": 25,
+        "line_sha256": "f51702e06b0fd30258928d06cbfefbbc0c57bb5d43fe63f53b74fff32636d76a",
+        "heading": "Application of the Act to electronic cheque and truncated cheque"
+      },
+      {
+        "number": "82",
+        "page": 33,
+        "line": 41,
+        "line_sha256": "e08c204325ead7a595152ce53ce7af21480bf1a7d99b269d2506d2a4b9f618aa",
+        "heading": "Controller, Deputy Controller and Assistant Controller to be public servants"
+      },
+      {
+        "number": "83",
+        "page": 33,
+        "line": 44,
+        "line_sha256": "ae83ab75cde63e7afc302bda14408a59b4b481bff97d8283975ed5f3584999ec",
+        "heading": "Power to give directions"
+      },
+      {
+        "number": "84",
+        "page": 33,
+        "line": 47,
+        "line_sha256": "24dc10987ac58365514d1a3052ded4496587058cf800f7c58908b9f7d2b96b8a",
+        "heading": "Protection of action taken in good faith"
+      },
+      {
+        "number": "84A",
+        "page": 34,
+        "line": 4,
+        "line_sha256": "735bb9abcc12c008458ce91a9ac3ded24b9a4f3f8daf6c754db0ebb9a6ae2f81",
+        "heading": "Modes or methods for encryption"
+      },
+      {
+        "number": "84B",
+        "page": 34,
+        "line": 7,
+        "line_sha256": "491fb5abb9595566e5dbaafccb518d9afb69d66aa60acc16ba5a692fcd902000",
+        "heading": "Punishment for abetment of offences"
+      },
+      {
+        "number": "84C",
+        "page": 34,
+        "line": 13,
+        "line_sha256": "feceec073a3ecd312e16d092938561561c8207db1c0b6b673b622cc52111c4b8",
+        "heading": "Punishment for attempt to commit offences"
+      },
+      {
+        "number": "85",
+        "page": 34,
+        "line": 19,
+        "line_sha256": "a387bea8cc7539d90869a6ce204a30b011c15aeb12509747885a838fd0c04faa",
+        "heading": "Offences by companies"
+      },
+      {
+        "number": "86",
+        "page": 34,
+        "line": 37,
+        "line_sha256": "ddb02b1bba5249477cc50e68cb2601cbb4b7da15e88fc612113d4a2378406862",
+        "heading": "Removal of difficulties"
+      },
+      {
+        "number": "87",
+        "page": 34,
+        "line": 45,
+        "line_sha256": "a0da25011755cd4a80f86de2879213b856b11308002c262ede7c7b2988fc392f",
+        "heading": "Power of Central Government to make rules"
+      },
+      {
+        "number": "88",
+        "page": 36,
+        "line": 35,
+        "line_sha256": "c36303ff68eeaa29eb9dc4b80e6540d27958cc8202d7a0a5004d59acbeaa8896",
+        "heading": "Constitution of Advisory Committee"
+      },
+      {
+        "number": "89",
+        "page": 37,
+        "line": 4,
+        "line_sha256": "c7b212a23ef547ae0c9b81dfa9af4862006f2cd6971d9e484f7a0e1ee526b6ad",
+        "heading": "Power of Controller to make regulations"
+      },
+      {
+        "number": "90",
+        "page": 37,
+        "line": 31,
+        "line_sha256": "78e4b5efbd98447419f83289ddef5c509562930a8dfb0ec0046a527ba4895285",
+        "heading": "Power of State Government to make rules"
+      },
+      {
+        "number": "91",
+        "page": 37,
+        "line": 42,
+        "line_sha256": "e042ed018046f5c5b7ed09c7f1016c59fa68e1b19d916dbfa1bf2feab5b31e7d",
+        "heading": "[Amendment of Act 45 of 1860"
+      },
+      {
+        "number": "92",
+        "page": 37,
+        "line": 44,
+        "line_sha256": "bfb96d3bd2a25e0434cab4ab08c6aefd8bf0722d3c5397794bc0741e29f38184",
+        "heading": "[Amendment of Act 1 of 1872"
+      },
+      {
+        "number": "93",
+        "page": 37,
+        "line": 45,
+        "line_sha256": "4d8ef687a12aadfb3a15ee839acead0ab969bd6fff5bc723a8a5161b5c818ec6",
+        "heading": "[Amendment of Act 18 of 1891"
+      },
+      {
+        "number": "94",
+        "page": 37,
+        "line": 46,
+        "line_sha256": "ce35198ffc42c1b059813675bcb6afe4bbe05cabea5d8711f03ccfde9f0eadc7",
+        "heading": "[Amendment of Act 2 of 1934"
+      }
+    ],
+    "end": {
+      "page": 38,
+      "line": 2,
+      "line_sha256": "7cc92ad00be941026bb0e9e097122f3f5df50baabbbb48a272c331a91ee5c4b3"
+    }
+  },
+  "DPDP": {
+    "sha256": "dda561b9fd6420e1b99157b60f92bb0470a6154c6d559bbee3482ac255ac2c24",
+    "anchors": [
+      {
+        "number": "1",
+        "page": 5,
+        "line": 11,
+        "line_sha256": "c4abb1b3aeac8dc325f65edfa776aeda20eee7b16bccd98210f88a48bff9ce97",
+        "heading": "Short title and commencement"
+      },
+      {
+        "number": "2",
+        "page": 5,
+        "line": 17,
+        "line_sha256": "6f252d7114400cc7fa69b0bd6af50f338c167b01f4e6b4d757f60e47b82a49b6",
+        "heading": "Definitions"
+      },
+      {
+        "number": "3",
+        "page": 7,
+        "line": 8,
+        "line_sha256": "763de1935220fb05707a5d254cdbed8505db36eb145c8df80aae6c30b7db3bf2",
+        "heading": "Application of Act"
+      },
+      {
+        "number": "4",
+        "page": 7,
+        "line": 27,
+        "line_sha256": "ecfd67ad0d97baacaef29e483fe03a63c992fc7488f24fbcb58ba977c49325ec",
+        "heading": "Grounds for processing personal data"
+      },
+      {
+        "number": "5",
+        "page": 7,
+        "line": 33,
+        "line_sha256": "b957b4bfa6ca78df1c8e15a07fb67ef9829a53e356c60ef25719cd969740a6fa",
+        "heading": "Notice"
+      },
+      {
+        "number": "6",
+        "page": 8,
+        "line": 24,
+        "line_sha256": "2d5ed05f5e072aee34d5ecd1623ff29eae079c9fe6d6fbf1e8b76652bedaaa8e",
+        "heading": "Consent"
+      },
+      {
+        "number": "7",
+        "page": 9,
+        "line": 35,
+        "line_sha256": "0e3798eb0b79346e15def66cdf29c61dc5540c13a6ddd0a67fe52da1103c659f",
+        "heading": "Certain legitimate uses"
+      },
+      {
+        "number": "8",
+        "page": 10,
+        "line": 39,
+        "line_sha256": "66ce9788995709e0ddd076208d793315a4fb6757259d738c559d8acec4992215",
+        "heading": "General obligations of Data Fiduciary"
+      },
+      {
+        "number": "9",
+        "page": 11,
+        "line": 42,
+        "line_sha256": "bda0e643237f0b4703ec014325dfb5a1b2371e99344cbca7cf976b958fcddb2f",
+        "heading": "Processing of personal data of children"
+      },
+      {
+        "number": "10",
+        "page": 12,
+        "line": 14,
+        "line_sha256": "f88b010d706980ae6509ac5185093c7565e531db6d55d808768b5750059fd12f",
+        "heading": "Additional obligations of Significant Data Fiduciary"
+      },
+      {
+        "number": "11",
+        "page": 12,
+        "line": 42,
+        "line_sha256": "90cbc8cc2a461d67b9053418bdc25857dd46d31f077e6c0395769272fb996a16",
+        "heading": "Right to access information about personal data"
+      },
+      {
+        "number": "12",
+        "page": 13,
+        "line": 15,
+        "line_sha256": "8f39039fe5d43518e3ecb1cd3bf314c0d921566221d7f99acecb56b9f4dadf7f",
+        "heading": "Right to correction and erasure of personal data"
+      },
+      {
+        "number": "13",
+        "page": 13,
+        "line": 28,
+        "line_sha256": "4024c6ecd794ac7d3e6e4915b315ea45c1f7c5639c821a82d2f6169d261dc9fc",
+        "heading": "Right of grievance redressal"
+      },
+      {
+        "number": "14",
+        "page": 13,
+        "line": 38,
+        "line_sha256": "38274dd55bd0499d6b83a24cecd35c993d3339fab6a345542273f2a64a736a9c",
+        "heading": "Right to nominate"
+      },
+      {
+        "number": "15",
+        "page": 13,
+        "line": 45,
+        "line_sha256": "affa2670593cb48c4ed12457915c877a8f26830eeada5e2938987ca97f0857b7",
+        "heading": "Duties of Data Principal"
+      },
+      {
+        "number": "16",
+        "page": 14,
+        "line": 13,
+        "line_sha256": "8757176263d28d0293c77bcbd7ad2ff900e25f9e2d91bc304de6cb6bf6d037ee",
+        "heading": "Processing of personal data outside India"
+      },
+      {
+        "number": "17",
+        "page": 14,
+        "line": 19,
+        "line_sha256": "3cf72740b5eac5b9cc731beaeaad9ae67d439184d871f3bcc69ad27b38ba7364",
+        "heading": "Exemptions"
+      },
+      {
+        "number": "18",
+        "page": 15,
+        "line": 25,
+        "line_sha256": "c8c42d66a58926a005495ab1f4c39ea05558a91ca55e346f9b30c1c30264b295",
+        "heading": "Establishment of Board"
+      },
+      {
+        "number": "19",
+        "page": 15,
+        "line": 32,
+        "line_sha256": "33cb071c1e715b582ded7982fdfc42259ad7db48a390edf7bd33899114228954",
+        "heading": "Composition and qualifications for appointment of Chairperson and Members"
+      },
+      {
+        "number": "20",
+        "page": 15,
+        "line": 43,
+        "line_sha256": "8c93ac00301ffe56772a28ddad160a905fee7b1158e4934a6bb0f3d4e738fc09",
+        "heading": "Salary, allowances payable to and term of office"
+      },
+      {
+        "number": "21",
+        "page": 16,
+        "line": 4,
+        "line_sha256": "0cd2d672a23b96eae80ec08bb696ec0d65d2a626c4265560df418a7f669d04be",
+        "heading": "Disqualifications for appointment and continuation as Chairperson and Members of Board"
+      },
+      {
+        "number": "22",
+        "page": 16,
+        "line": 17,
+        "line_sha256": "1091db71934ee9f90290d113e93a8112f76cd5c0c488c11db8db67c814974ef8",
+        "heading": "Resignation by Members and filling of vacancy"
+      },
+      {
+        "number": "23",
+        "page": 16,
+        "line": 30,
+        "line_sha256": "cf41bcf5034f11f08781822465ff32e0e23de705e9a9ceda737b2348b5b89905",
+        "heading": "Proceedings of Board"
+      },
+      {
+        "number": "24",
+        "page": 16,
+        "line": 41,
+        "line_sha256": "3d85a91629ef8babd3f22f4ec7ffea2b97a20aba044c988b2ced42066df2e603",
+        "heading": "Officers and employees of Board"
+      },
+      {
+        "number": "25",
+        "page": 17,
+        "line": 2,
+        "line_sha256": "b61eef44050be9482d0fcfa6210197c462c8b5a2c6c54526a879c0724857ede5",
+        "heading": "Members and officers to be public servants"
+      },
+      {
+        "number": "26",
+        "page": 17,
+        "line": 6,
+        "line_sha256": "5d7dd61db288d9380d03ca7ef2073f7b2d5a3a7a4c911f24158d96a1ce2e5dd6",
+        "heading": "Powers of Chairperson"
+      },
+      {
+        "number": "27",
+        "page": 17,
+        "line": 15,
+        "line_sha256": "4a65c1d2e35d5bbc4445335f9d8f81932f63be627e4a9a987212eb84056e858f",
+        "heading": "Powers and functions of Board"
+      },
+      {
+        "number": "28",
+        "page": 17,
+        "line": 41,
+        "line_sha256": "8d3c6c60bab031ce38bc45c2165ff52adec843e3802277336df88b1974e828bd",
+        "heading": "Procedure to be followed by Board"
+      },
+      {
+        "number": "29",
+        "page": 18,
+        "line": 35,
+        "line_sha256": "90b22d6fab0a0ac73e1429d5d7c14cd6d47c4b90c902ad6f877587aff14ce29e",
+        "heading": "Appeal to Appellate Tribunal"
+      },
+      {
+        "number": "30",
+        "page": 19,
+        "line": 22,
+        "line_sha256": "42a7f72f05bb77171b428f710f190a7ceaa643362ca91736b116ca0c21b138e9",
+        "heading": "Orders passed by Appellate Tribunal to be executable as decree"
+      },
+      {
+        "number": "31",
+        "page": 19,
+        "line": 28,
+        "line_sha256": "174cfe9ca6363381eca025ddcbbbd32e73178586325c6f63f60c47c608cb2a00",
+        "heading": "Alternate dispute resolution"
+      },
+      {
+        "number": "32",
+        "page": 19,
+        "line": 32,
+        "line_sha256": "803fe32bc92eddc9d1487f603dedbf30d88cde7c28c9da4808502f0b860c0661",
+        "heading": "Voluntary undertaking"
+      },
+      {
+        "number": "33",
+        "page": 20,
+        "line": 4,
+        "line_sha256": "ced6f7f43b90fc203c291d8e93cf61a9e35e499c48859a58c7d061531019d086",
+        "heading": "Penalties"
+      },
+      {
+        "number": "34",
+        "page": 20,
+        "line": 18,
+        "line_sha256": "86ad6edd463a72c33c4f2107a6d582defdc8bbde7164aa5dbeba0228fad48307",
+        "heading": "Crediting sums realised by way of penalties to Consolidated Fund of India"
+      },
+      {
+        "number": "35",
+        "page": 20,
+        "line": 23,
+        "line_sha256": "f5c801bd2ca72eb9dfdef76690411cb9d4dfc99e1ddbdfbf88428bc91872f09f",
+        "heading": "Protection of action taken in good faith"
+      },
+      {
+        "number": "36",
+        "page": 20,
+        "line": 27,
+        "line_sha256": "4a98e48fa3a4942fa9280f315d75dd7c9ce04c471cf9dbb8a9acb21406444978",
+        "heading": "Power to call for information"
+      },
+      {
+        "number": "37",
+        "page": 20,
+        "line": 29,
+        "line_sha256": "508c4298686fa3ad88899ec5fb0fd0fb9bdbf63a9011c99b0ed07bf0d978713e",
+        "heading": "Power of Central Government to issue directions"
+      },
+      {
+        "number": "38",
+        "page": 21,
+        "line": 5,
+        "line_sha256": "0a90c7c11b7ddb23a8b2d66918e7725b653a0653394cc0736a3c1c332bac330b",
+        "heading": "Consistency with other laws"
+      },
+      {
+        "number": "39",
+        "page": 21,
+        "line": 9,
+        "line_sha256": "ad846f628ee750c68868a171577a44cc411b7a835ef9e3cb298de679a5465781",
+        "heading": "Bar of jurisdiction"
+      },
+      {
+        "number": "40",
+        "page": 21,
+        "line": 13,
+        "line_sha256": "4fe8ca1fc9644bfd05161929112da2b4faf4c0871ba4e1730aaf6be62a1e040c",
+        "heading": "Power to make rules"
+      },
+      {
+        "number": "41",
+        "page": 22,
+        "line": 24,
+        "line_sha256": "3f1e02c05a2fcfd78e1333e816e1cbb924d6871ea96050ae8f187291b80d631a",
+        "heading": "Laying of rules and certain notifications"
+      },
+      {
+        "number": "42",
+        "page": 22,
+        "line": 33,
+        "line_sha256": "29c6087f6607c0e5d2f67e9bab5e12678986c091db4434f3934e837d8be055ea",
+        "heading": "Power to amend Schedule"
+      },
+      {
+        "number": "43",
+        "page": 22,
+        "line": 39,
+        "line_sha256": "1446d6d3faf0a9926efb9638854cb8e33d24038dd221309151ac730c7bb4c623",
+        "heading": "Power to remove difficulties"
+      },
+      {
+        "number": "44",
+        "page": 23,
+        "line": 4,
+        "line_sha256": "fada2ace78488a7a1463887876300edfa568b290328245815db4fb3e25fe97aa",
+        "heading": "Amendments to certain Acts"
+      }
+    ],
+    "end": {
+      "page": 24,
+      "line": 2,
+      "line_sha256": "55e9f141f90216d306db31088aa1233c0c0896df986203de024669e8785ebda3"
+    }
+  },
+  "DPDPR": {
+    "sha256": "eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08",
+    "anchors": [
+      {
+        "number": "1",
+        "page": 24,
+        "line": 21,
+        "line_sha256": "c50cd2bf68b2640ff78ff7323944dffc1eb27ca06d5d8a84799e55746aa35346",
+        "heading": "Short title and commencement"
+      },
+      {
+        "number": "2",
+        "page": 24,
+        "line": 27,
+        "line_sha256": "f490d62269c1c2d62c84b509a546e140bbc7b9224247abc6b8ddc56d6582b155",
+        "heading": "Definitions"
+      },
+      {
+        "number": "3",
+        "page": 24,
+        "line": 36,
+        "line_sha256": "64b686506a8ba84c5fc92776bb81c031bb1939281296f1d23cf29d48a07fdc46",
+        "heading": "Notice given by Data Fiduciary to Data Principal"
+      },
+      {
+        "number": "4",
+        "page": 25,
+        "line": 6,
+        "line_sha256": "a407a6c578a010fd86c6a55b3cca28401bd2b1f0001bf9b3b1da4f842880b551",
+        "heading": "Registration and obligations of Consent Manager"
+      },
+      {
+        "number": "5",
+        "page": 25,
+        "line": 28,
+        "line_sha256": "1cc841e37c4dea1c1e3d32f2ab691d9898c3e85e6209b6b93972517f1b038815",
+        "heading": "Processing of personal data for provision or issue of subsidy, benefit, service, certificate, licence or permit by State and its instrumentalities"
+      },
+      {
+        "number": "6",
+        "page": 26,
+        "line": 2,
+        "line_sha256": "4577ff0f7478cdede40b1f12c012713e7da98781d98f3f2b783f7a802e142d7c",
+        "heading": "Reasonable security safeguards"
+      },
+      {
+        "number": "7",
+        "page": 26,
+        "line": 26,
+        "line_sha256": "6e3d8992e0a72a7354958f1b5ce6e56f120249eba14f2af00670648d70567fa4",
+        "heading": "Intimation of personal data breach"
+      },
+      {
+        "number": "8",
+        "page": 27,
+        "line": 2,
+        "line_sha256": "38da3b62b1e34fc64c9310e6d7d64659f3b34a8903efbdeeac455c6b53960221",
+        "heading": "Time period for specified purpose to be deemed as no longer being served"
+      },
+      {
+        "number": "9",
+        "page": 27,
+        "line": 27,
+        "line_sha256": "08d052f9b4c2a2331fd1bfacca20a443912c2c4e85babed50b3b0f9adfd502ee",
+        "heading": "Contact information of person to answer questions about processing"
+      },
+      {
+        "number": "10",
+        "page": 27,
+        "line": 32,
+        "line_sha256": "6573306f443f792c75915e58ef711e3ce854d5088983bbd8c25fb10c6007e918",
+        "heading": "Verifiable consent for processing of personal data of child"
+      },
+      {
+        "number": "11",
+        "page": 28,
+        "line": 34,
+        "line_sha256": "cdc73a2f9581405ae33bdb5b32ba64a9f462b83858ec67b3dd87c396b9dcec34",
+        "heading": "Verifiable consent for processing of personal data of person with disability who has lawful guardian"
+      },
+      {
+        "number": "12",
+        "page": 29,
+        "line": 21,
+        "line_sha256": "8f7b6fe78a05f59c89530a342ca562b33b5a2d524f52c9074b8be9722f0335f8",
+        "heading": "Exemptions from certain obligations applicable to processing of personal data of child"
+      },
+      {
+        "number": "13",
+        "page": 29,
+        "line": 28,
+        "line_sha256": "1995937a6d40a525cb1c22381707c979cf937b7a40403e3caf79174c90310d9d",
+        "heading": "Additional obligations of Significant Data Fiduciary"
+      },
+      {
+        "number": "14",
+        "page": 29,
+        "line": 46,
+        "line_sha256": "b1aa5a09cc9b52ba0588b5a1b87cdc08d7df7a3e70e7f3bfd90cf5e8a4b6b98b",
+        "heading": "Rights of Data Principals"
+      },
+      {
+        "number": "15",
+        "page": 30,
+        "line": 20,
+        "line_sha256": "915f0018b74ff6b60b6a5dd83b5a4118ae07a37d03170d260dea14ded9b55bef",
+        "heading": "Transfer of personal data outside the territory of India"
+      },
+      {
+        "number": "16",
+        "page": 30,
+        "line": 25,
+        "line_sha256": "b6e30f9d3a2f92d2eb9d5f4ef824fc6d4978e2d2951639999276941259179a82",
+        "heading": "Exemption from Act for research, archiving or statistical purposes"
+      },
+      {
+        "number": "17",
+        "page": 30,
+        "line": 28,
+        "line_sha256": "62995c4f582dd67117f43533937cc8fa7d79cb20f394983f420724624a8f5f79",
+        "heading": "Appointment of Chairperson and other Members"
+      },
+      {
+        "number": "18",
+        "page": 30,
+        "line": 46,
+        "line_sha256": "4a6db8692afc6d569be27e571819536827c8d2c9147051b4717c8143e3afcf46",
+        "heading": "Salary, allowances and other terms and conditions of service of Chairperson and other Members"
+      },
+      {
+        "number": "19",
+        "page": 30,
+        "line": 49,
+        "line_sha256": "87c936cb73f857bae208789b43fe9e76edaeb321fc5ccf2fff312a039342d268",
+        "heading": "Procedure for meetings of Board and authentication of its orders, directions and instruments"
+      },
+      {
+        "number": "20",
+        "page": 31,
+        "line": 26,
+        "line_sha256": "1751477b5fb98088c396404456316676f05aab2a36aa18fcd21ba9fa9631ebf8",
+        "heading": "Functioning of Board as digital office"
+      },
+      {
+        "number": "21",
+        "page": 31,
+        "line": 30,
+        "line_sha256": "c1e553bd81bfde38fb4d2cb97fd2f2cfa15dfbc7e6e04b0d049e6419a13a63d1",
+        "heading": "Terms and conditions of appointment and service of officers and employees of Board"
+      },
+      {
+        "number": "22",
+        "page": 31,
+        "line": 35,
+        "line_sha256": "85427d663e4bd3cfbed09f93cc6996a896f8dd1e76225aad4ce02936277adaf4",
+        "heading": "Appeal to Appellate Tribunal"
+      },
+      {
+        "number": "23",
+        "page": 32,
+        "line": 2,
+        "line_sha256": "f2227127225035dc2bc9a4304889d7ea37a5793155237dbc70c7edcc291ec163",
+        "heading": "Calling for information from Data Fiduciary or intermediary"
+      }
+    ],
+    "end": {
+      "page": 32,
+      "line": 13,
+      "line_sha256": "da5749d62edd3b1ccb3c180abf0ba01136b009ee697208e9a3473c71e4c1fdac"
+    }
+  },
+  "ITR": {
+    "sha256": "a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d",
+    "anchors": [
+      {
+        "number": "1",
+        "page": 1,
+        "line": 12,
+        "line_sha256": "c57406844c45b09c349086aaa431b980ac0711c79015ff45a5955cf490ee1e89",
+        "heading": "Short Title and Commencement"
+      },
+      {
+        "number": "2",
+        "page": 1,
+        "line": 15,
+        "line_sha256": "42ee79569bce0c047497685fda83482af8f3bf632c5f3a4efe41c9e05ae50e6b",
+        "heading": "Definitions"
+      },
+      {
+        "number": "3",
+        "page": 5,
+        "line": 16,
+        "line_sha256": "b8eea52b7ce25386dc7f57c6598db1dcc3bf9c67086fda8d34f33a516c3b1680",
+        "heading": "Due diligence by an intermediary"
+      },
+      {
+        "number": "3A",
+        "page": 13,
+        "line": 14,
+        "line_sha256": "d64979eed462155f4ab848a1b619d9c78c95c8990c2261ee335f30e062617b6f",
+        "heading": "Appeal to Grievance Appellate Committee(s)"
+      },
+      {
+        "number": "4",
+        "page": 13,
+        "line": 38,
+        "line_sha256": "84e526f1c6ae6640c3a9c80847772a028d9ceae14bddc45926b70f3757aea7d8",
+        "heading": "Additional due diligence to be observed by significant social media intermediary [and online gaming intermediary]"
+      },
+      {
+        "number": "4A",
+        "page": 18,
+        "line": 12,
+        "line_sha256": "7cbac2b42f7a6cecb77ca138018d31f017a82239178001c0e80f9dfdd77d85ce",
+        "heading": "Verification of online real money game"
+      },
+      {
+        "number": "4B",
+        "page": 21,
+        "line": 6,
+        "line_sha256": "5d3101eaf12238b41728ebd014d2781580a110cb1d9688cb003dced9c8c2895f",
+        "heading": "Applicability of certain obligations after an initial period"
+      },
+      {
+        "number": "4C",
+        "page": 21,
+        "line": 13,
+        "line_sha256": "5b45a2d474780af471fcb136b5d56892a3c7eb24c641a9f39f8bef51a5704e7f",
+        "heading": "Obligations in relation to online game other than online real money game"
+      },
+      {
+        "number": "5",
+        "page": 21,
+        "line": 26,
+        "line_sha256": "b9309fe205620dd3f241f7e94afcee3d9900d33ed7cacd769ac96b8de63274a3",
+        "heading": "Additional due diligence to be observed by an intermediary in relation to news and current affairs content"
+      },
+      {
+        "number": "6",
+        "page": 21,
+        "line": 38,
+        "line_sha256": "41d89539b6e9d808d834b9e57929c2f366398a15880a38ed0b498d6307bcc781",
+        "heading": "Notification of other intermediary"
+      },
+      {
+        "number": "7",
+        "page": 22,
+        "line": 14,
+        "line_sha256": "150192d86ab77a2ce046a06b70e43c2dd4515a10b8b0607f0a003c484ff1ab2d",
+        "heading": "Non-observance of Rules"
+      },
+      {
+        "number": "8",
+        "page": 22,
+        "line": 21,
+        "line_sha256": "f4aa727fcd47928a4ba988e95daf9ad7ee2663208ce77e276a059635addb31c4",
+        "heading": "Application of this Part"
+      },
+      {
+        "number": "9",
+        "page": 23,
+        "line": 4,
+        "line_sha256": "e3e0dad040ff6ee9743225f92a57fcee65ad71a6bca1c73442d5a36cdbe8bc55",
+        "heading": "Observance and adherence to the Code"
+      },
+      {
+        "number": "10",
+        "page": 23,
+        "line": 18,
+        "line_sha256": "ff4229a261f6bd822d148baf23e045999c81fc4e5ec6ec653145b9ec1cc852be",
+        "heading": "Furnishing and processing of grievance"
+      },
+      {
+        "number": "11",
+        "page": 24,
+        "line": 2,
+        "line_sha256": "6f23cd1b4a11363ec0562d0d5bc7c46280d1d48b427e499225f60120f8d5b6bf",
+        "heading": "Self-Regulating mechanism at Level I"
+      },
+      {
+        "number": "12",
+        "page": 24,
+        "line": 30,
+        "line_sha256": "7076298c5148f753dc83027c63572bca23f22b7ed6ff04a65bf90cb18e7c5b44",
+        "heading": "Self-regulating body"
+      },
+      {
+        "number": "13",
+        "page": 25,
+        "line": 36,
+        "line_sha256": "c641c980a089833de4d9e948e623fdbfd4c22df32de76b5a59442278ce65d226",
+        "heading": "Oversight mechanism"
+      },
+      {
+        "number": "14",
+        "page": 26,
+        "line": 13,
+        "line_sha256": "a0c474c52968c83b3bfa3eb8cd6ecc66775a84e84546f6dbdfa85c3d2140883f",
+        "heading": "Inter-Departmental Committee"
+      },
+      {
+        "number": "15",
+        "page": 27,
+        "line": 17,
+        "line_sha256": "7bb0389004f54f7a240810387754569bd42b37dd05c34030d6cfd79e5cba7db0",
+        "heading": "Procedure for issuing of direction"
+      },
+      {
+        "number": "16",
+        "page": 27,
+        "line": 30,
+        "line_sha256": "59da0b7cbd408fab701b2a6bc7e25d86c67ec1af6a4672d672058baeb5728b3b",
+        "heading": "Blocking of information in case of emergency"
+      },
+      {
+        "number": "17",
+        "page": 28,
+        "line": 11,
+        "line_sha256": "dc8e9fd4a39b57b2f73b6b3384dbe6ada7a067e5cfb74c16a43f2b233b55b35d",
+        "heading": "Review of directions issued"
+      },
+      {
+        "number": "18",
+        "page": 28,
+        "line": 27,
+        "line_sha256": "b0e3a875bf11a6b1dabed8eef785748abff5b67b5e83142875cb73408b34a232",
+        "heading": "Furnishing of information"
+      },
+      {
+        "number": "19",
+        "page": 29,
+        "line": 2,
+        "line_sha256": "11f9f87c0bf70fcda244e462efcf058e6b0d1e0b564f448c6c804fb95463c249",
+        "heading": "Disclosure of Information"
+      }
+    ],
+    "end": {
+      "page": 32,
+      "line": 2,
+      "line_sha256": "5a40b6fdb0ca155a30504aa62f93a7c5f98024d0cf805aa0bb84f646fc2706b9"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+ {"id":"D01","question":"When do temporary access cards expire?","expected":["DEMO:1"]},
+ {"id":"D02","question":"Where are research notes archived?","expected":["DEMO:2"]},
+ {"id":"D03","question":"When is lost equipment reported?","expected":["DEMO:3"]},
+ {"id":"D04","question":"What does travel reimbursement require?","expected":["DEMO:4"]},
+ {"id":"D05","question":"When is backup restoration tested?","expected":["DEMO:5"]},
+ {"id":"D06","question":"What is the lunar orbit velocity?","expected":[]}
+]

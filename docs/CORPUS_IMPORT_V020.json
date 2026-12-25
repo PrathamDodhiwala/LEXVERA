@@ -1,0 +1,22 @@
+[
+  {
+    "key": "IT",
+    "sections": 125,
+    "sha256": "003b3218fe399b293c73f6aef9ca52e5c1d080388c43fb0523572c1dc5f3d529"
+  },
+  {
+    "key": "DPDP",
+    "sections": 44,
+    "sha256": "dda561b9fd6420e1b99157b60f92bb0470a6154c6d559bbee3482ac255ac2c24"
+  },
+  {
+    "key": "DPDPR",
+    "sections": 23,
+    "sha256": "eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08"
+  },
+  {
+    "key": "ITR",
+    "sections": 23,
+    "sha256": "a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d"
+  }
+]

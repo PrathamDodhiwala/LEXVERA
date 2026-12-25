@@ -1,0 +1,42 @@
+[
+  {
+    "key": "IT",
+    "title": "Information Technology Act, 2000",
+    "kind": "section",
+    "edition": "India Code consolidation as on 27 June 2025",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content",
+    "start_page": 7,
+    "min_sections": 125,
+    "filename": "IT_Act_2000.pdf"
+  },
+  {
+    "key": "DPDP",
+    "title": "Digital Personal Data Protection Act, 2023",
+    "kind": "section",
+    "edition": "India Code consolidation as on 19 November 2025",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf",
+    "start_page": 4,
+    "min_sections": 44,
+    "filename": "DPDP_Act_2023.pdf"
+  },
+  {
+    "key": "DPDPR",
+    "title": "Digital Personal Data Protection Rules, 2025",
+    "kind": "rule",
+    "edition": "G.S.R. 846(E), 13 November 2025; check corrigendum G.S.R. 892(E) separately",
+    "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+    "start_page": 24,
+    "min_sections": 23,
+    "filename": "DPDP_Rules_2025.pdf"
+  },
+  {
+    "key": "ITR",
+    "title": "IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+    "kind": "rule",
+    "edition": "MeitY consolidation updated 10 February 2026; check 26 February corrigenda",
+    "url": "https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf",
+    "start_page": 1,
+    "min_sections": 23,
+    "filename": "IT_Intermediary_Rules_2021.pdf"
+  }
+]
